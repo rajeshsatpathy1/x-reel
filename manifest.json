@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "X Auto Scroll",
+  "version": "2.0.0",
+  "description": "Full-screen, TikTok-style video feed and hands-free auto scrolling for X (Twitter) on desktop.",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage"],
+  "host_permissions": ["https://x.com/*", "https://twitter.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["feed.js"],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "X Auto Scroll",
+    "default_popup": "popup.html"
+  }
+}

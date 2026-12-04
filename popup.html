@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 280px; margin: 0; padding: 16px; font: 14px system-ui, sans-serif; color: #0f1419; }
+    h1 { font-size: 16px; margin: 0 0 12px; }
+    h2 { font-size: 13px; margin: 18px 0 8px; color: #536471; text-transform: uppercase; letter-spacing: .04em; }
+    button { width: 100%; padding: 10px; border: 0; border-radius: 999px; background: #1d9bf0;
+             color: #fff; font-weight: 700; font-size: 14px; cursor: pointer; }
+    button.on { background: #f4212e; }
+    button.dark { background: #0f1419; }
+    button:disabled { background: #ccd; cursor: not-allowed; }
+    label { display: flex; justify-content: space-between; margin: 12px 0 4px; }
+    label.check { justify-content: flex-start; gap: 8px; align-items: center; }
+    input[type=range] { width: 100%; }
+    small { color: #536471; display: block; margin-top: 6px; line-height: 1.5; }
+    #msg { color: #536471; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>X Auto Scroll</h1>
+
+  <h2>Video feed</h2>
+  <button id="reel" class="dark">▶ Open video feed</button>
+  <small>X's recommended videos, one at a time, like the phone app. Starts from the video on screen.
+    Scroll or ↑/↓ to switch.<br>
+    Tip: press <b>Alt+V</b> on the page instead. It also goes full screen straight away.</small>
+  <label class="check"><input type="checkbox" id="fsOpensFeed"> A video's ⛶ full-screen button opens the feed</label>
+
+  <h2>Timeline</h2>
+  <button id="toggle">Start auto scroll</button>
+  <label><span>Speed</span><span id="val"></span></label>
+  <input id="speed" type="range" min="20" max="1500" step="10" value="120">
+  <label class="check"><input type="checkbox" id="videoNext"> Jump to the next video when the one you're watching (with sound) ends</label>
+  <small>Alt+S start/stop · Alt+↑/↓ speed</small>
+
+  <div id="msg"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -7,7 +7,7 @@ flowchart TD
     C --> D["Report a narrow screen for a moment<br>(the viewer only opens below 800px)"]
     D --> E["Open /user/status/id/mediaviewer<br>for the chosen video"]
     E --> F{"Viewer opened?"}
-    F -- Yes --> G["Ask the viewer to load<br>X's recommended videos"]
+    F -- Yes --> G["Ask the viewer to load<br>the recommended feed"]
     G --> H["Add desktop controls: wheel and keys,<br>settings menu, auto-next, full screen"]
     F -- No --> I["content.js fallback reel:<br>videos from the current page, one at a time"]
     H --> J["Esc closes the feed and returns to the timeline<br>(opened from ⛶: leaving full screen does too)"]

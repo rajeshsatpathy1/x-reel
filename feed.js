@@ -1,7 +1,7 @@
 // Runs in X's own page context (MAIN world) so it can use X's web app.
 //
 // X's web app already contains the phone's immersive video feed: open one
-// video and it keeps serving X's recommended videos ("ImmersiveMedia"). On the
+// video and it keeps serving recommended videos ("ImmersiveMedia"). On the
 // web it's hidden behind two feature switches and only allowed on screens
 // narrower than 800px. This script:
 //   1. turns those switches on through X's own built-in override slot,

@@ -6,7 +6,7 @@ A Chrome extension that brings the X (Twitter) phone app's full-screen video fee
 
 ## Features
 
-- **Video feed.** Opens X's hidden immersive player in full screen on the video you're watching, then keeps going through X's recommended videos.
+- **Video feed.** Opens X's hidden immersive player in full screen on the video you're watching, then keeps going through the videos X recommends.
 - **Desktop controls.** Controls appear on mouse move. Click to pause. Settings menu for playback speed and video quality.
 - **Keyboard shortcuts.** Match X's own: `Space`/`K` pause, `M` mute, `←`/`→` seek, `J`/`↓` next, `L` like, and more (press `?` in the feed).
 - **Full-screen button.** A video's ⛶ button can open the feed instead of plain full screen (on by default, can be switched off).

@@ -605,7 +605,7 @@
     try { s = JSON.parse(e.detail); } catch {}
     feedActive = !!s.active;
     if (s.active) stop();
-    if (s.opened) toast("X video feed · scroll or ↑/↓ for next · Esc to close");
+    if (s.opened) toast("Video feed · scroll or ↑/↓ for next · Esc to close");
     if (s.error) {
       // X changed something: fall back to the page-based reel.
       toast("Couldn't open X's video feed (" + s.error + "). Showing videos from this page instead.");

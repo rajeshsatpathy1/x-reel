@@ -1,4 +1,4 @@
-# X Auto Scroll
+# X Reel
 
 A Chrome extension that brings the X (Twitter) phone app's full-screen video feed to desktop: one video at a time, X's own recommendations, scroll for the next one. It also auto-scrolls the timeline hands-free.
 
@@ -12,7 +12,7 @@ A Chrome extension that brings the X (Twitter) phone app's full-screen video fee
 - **Full-screen button.** A video's ⛶ button can open the feed instead of plain full screen (on by default, can be switched off).
 - **Auto scroll.** Scrolls the timeline at an adjustable speed (`Alt+S`).
 
-<img src="docs/screenshots/popup.png" alt="Extension popup" width="247">
+<img src="docs/screenshots/popup.png" alt="Extension popup" width="312">
 
 ## Install
 

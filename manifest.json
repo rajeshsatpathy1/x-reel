@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "X Auto Scroll",
+  "name": "X Reel",
   "version": "2.0.0",
   "description": "Full-screen, TikTok-style video feed and hands-free auto scrolling for X (Twitter) on desktop.",
   "minimum_chrome_version": "111",
@@ -20,7 +20,7 @@
     }
   ],
   "action": {
-    "default_title": "X Auto Scroll",
+    "default_title": "X Reel",
     "default_popup": "popup.html"
   }
 }
